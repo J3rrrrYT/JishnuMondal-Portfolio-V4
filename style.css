@@ -17,3 +17,18 @@ main,footer{max-width:1250px}header{top:10px;margin:10px auto;width:min(96%,1200
 .gallery .p0{grid-column:span 2;grid-row:span 2}.gallery .p5,.gallery .p6{grid-column:span 2}.gallery .photo img{width:100%;height:100%;object-fit:cover}
 #weapon-picker{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:8px 0}#weapon-picker button,#rematch,#exit-fight{font-size:12px;padding:6px 10px;min-height:32px}#weapon-picker button[aria-pressed=true]{background:#c8ad83;color:#101010}#match-record{color:#c8ad83}#duel{width:min(560px,94vw)}
 @media(max-width:600px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));height:300px}.gallery .p0{grid-row:span 2;grid-column:span 2}.gallery .p5,.gallery .p6{grid-column:span 2}#duel{max-height:42vh;overflow:auto}}
+/* V9: generous editorial rhythm and document-anchored resting Jerry */
+main>section{padding-block:clamp(88px,11vw,160px);scroll-margin-top:95px}
+.hero{min-height:88svh;padding-block:clamp(70px,9vw,130px);overflow:visible}
+.hero h1{margin-bottom:38px}.hero p{margin-bottom:24px}
+main>section h2{margin-bottom:clamp(28px,4vw,48px)}
+.timeline article{padding-block:24px}.project-row{padding-block:22px}
+.tools{position:relative;margin-bottom:58px;align-self:flex-start}
+#jerry-rest-anchor{display:none;position:absolute;left:0;top:calc(100% + 12px);width:90px;height:45px;pointer-events:none}
+body.jerry-rest #jerry-rest-anchor{display:block}
+#depth .depth-glow{display:block;opacity:.85;mask-image:none;background:radial-gradient(ellipse at 73% 29%,#c8ad8326,transparent 38%),radial-gradient(ellipse at 20% 76%,#79664d20,transparent 43%)}
+#depth .depth-stars{display:block;opacity:.45;background:radial-gradient(ellipse at 30% 40%,#c8ad8315,transparent 35%),radial-gradient(ellipse at 82% 80%,#c8ad831a,transparent 32%)}
+#depth .depth-grid{display:none}
+@media(max-width:750px){main>section{padding-block:76px}.hero{min-height:82svh;padding-block:65px}.timeline article,.project-row{padding-block:18px}}
+@media(prefers-reduced-motion:reduce){#depth>div{transform:none!important}}
+#battle-result{font-size:clamp(20px,4vw,32px);font-weight:800;color:#e9cf9d;padding:14px 0;letter-spacing:.04em}#battle-result[hidden],#rematch[hidden]{display:none!important}#duel #sound{font-size:12px;padding:6px 10px}#jerry-rest-anchor{top:calc(100% + 8px)}
